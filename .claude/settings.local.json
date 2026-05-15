@@ -1,7 +1,0 @@
-{
-  "permissions": {
-    "allow": [
-      "PowerShell($env:PATH = [System.Environment]::GetEnvironmentVariable\\(\"PATH\", \"Machine\"\\) + \";\" + [System.Environment]::GetEnvironmentVariable\\(\"PATH\", \"User\"\\); git config --global user.name \"AlexMovie113\"; git config --global user.email \"AlexMovie113@users.noreply.github.com\")"
-    ]
-  }
-}
