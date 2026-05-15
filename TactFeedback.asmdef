@@ -1,0 +1,17 @@
+{
+    "name": "TactFeedback",
+    "rootNamespace": "",
+    "references": [
+        "GUID:0ecb6666754c1c7438fd2aca4af9128f",
+        "GUID:ce522b6ed64c8be4c989a1d26d0e3275"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
