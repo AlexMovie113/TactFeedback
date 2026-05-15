@@ -4,7 +4,7 @@
 
 Unity runtime system that drives a BLE haptic glove to give tactile feedback when touching virtual objects in XR.
 
-When your hand touches a virtual object, the system detects the contact type (tap, slide, grab, pinch), reads the object's material properties (hardness, texture), and sends a modulated vibration command to the glove over Bluetooth.
+When your hand touches a virtual object, the system detects the contact type (touch, slide, hold), reads the object's material properties (hardness, texture), and sends a modulated vibration command to the glove over Bluetooth.
 
 ## Requirements
 
@@ -21,7 +21,7 @@ When your hand touches a virtual object, the system detects the contact type (ta
 Window → Package Manager → + → Add package from git URL:
 
 ```
-https://github.com/your-name/TactFeedback.git
+https://github.com/AlexMovie113/TactFeedback.git
 ```
 
 ### Manual
@@ -76,8 +76,6 @@ Create an actuator map via **Assets → Create → TactFeedback → GloveActuato
 | `Touch` | Finger actively presses against a surface |
 | `Slide` | Finger moves laterally along a surface |
 | `Hold` | Hand rests in contact without movement |
-| `Pinch` | Thumb and index finger both contact the same object |
-| `Grasp` | Full grab with 4+ contact zones |
 | `Release` | Contact ends |
 
 ## BLE
